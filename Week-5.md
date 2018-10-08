@@ -18,3 +18,4 @@ the original image on a Raspberry Pi that was connected to the external battery.
 tests that the commands did not allow the Raspberry Pi to boot cleanly and install the module,
 and that the module would shut down the Raspberry Pi during boot. I began working on these
 problems the next week.
+![Raspberry Pi](https://cdn.sparkfun.com//assets/parts/1/2/8/2/8/14643-Raspberry_Pi_3_B_-02.jpg)

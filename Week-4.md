@@ -1,7 +1,11 @@
 At the beginning of this week, I investigated the problems with the Slushengine GPIO pins. On
 Monday, I identified that the problem was in fact the set GPIOState function’s inability to write to
 port B. Leo and I had been working together on this problem, and he rewrote the function, which
-we tested, and verified that it solved the problem. After this, I began working on writing a Kernel
+we tested, and verified that it solved the problem.
+
+
+
+ After this, I began working on writing a Kernel
 Module to shutdown the Raspberry Pis when the move to reserve power. On the first day of this,
 I worked on loading kernel headers, and testing that they worked, which took a fairly long time,
 as it is substantially more complicated to do on the Raspberry Pis than on a desktop. The day

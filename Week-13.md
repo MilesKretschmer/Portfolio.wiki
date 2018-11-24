@@ -1,0 +1,1 @@
+All of this week, I was away in New York at the Empire Mock Trial Competition.

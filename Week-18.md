@@ -1,0 +1,1 @@
+I spent this week fixing and streamlining parts of the Cyprus Project. Based on a problem the Chladni plate group with one of the I2C ports, I fixed the Cyprus code that controlled it. I then spent the rest of the week reformatting the python code that sends commands to the Cyprus, in order to make it easier to use, and to update.

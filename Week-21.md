@@ -1,0 +1,5 @@
+At the beginning of this week, I created special functions for the purposes of servo control. I ran into a problem with the compare modes, for which I had initially recorded the number codes when I was testing the Cyprus initially. At this point, they seemed to have changed. I needed to set up a specific compare mode to control the servo, so I configured it to send code 1, which corresponded to < in the old version, and <= in the new version.
+
+This week I worked with Paul on the image that was shutting down inadvertently. He manually removed the Kernel module from image, leaving everything else intact. I tested it, and found it exhibited the same behavior. I concluded from this that the problem was not the kernel module.
+
+During the later part of the week, I spent some time reorganizing my work space, as everything was being moved.

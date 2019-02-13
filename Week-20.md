@@ -1,0 +1,3 @@
+This week, I noticed a problem with the streamlined version of the Cyprus code. Rather than include all of the generated source files from PSOC creator, it includes only those necessary to "build" the project, which then creates all necessary files. I noticed that the assignment of pins in the post build version of the files did not agree with the schematic. I attempted to remedy this by including the "design wide resources" file, which contains pin assignments, but this did not lock the pins into the correct assignment, and building the project reassigned them.
+
+I also worked with the Chladni plate group on using PWM to control a servo. I modified the PWM functions to take values in seconds, rather than in "counts," to make them easier to fit to the servo hardware.

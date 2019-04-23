@@ -1,0 +1,3 @@
+This week, I made minor changes to the Cypress code, while working on the PCB design. On the Cypress, I changed the behavior of the encoder trigger. Previously, it would briefly signal when the encoder entered the trigger range, then deactivate the trigger until it was set again. This, however, began to cause some problems in the Chladni plate, so I redesigned it. The new design was quite simple, It can be manually set to either on or off, and if it is on, it will have an on signal whenever the encoder reads within the trigger range.
+
+During this week, I finished making the footprints for components of the PCB, and began to lay them out. By the end of the week, I had a compact layout for all the footprints, and began to add traces connecting them.
